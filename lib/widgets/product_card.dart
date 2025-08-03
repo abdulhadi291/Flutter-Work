@@ -18,10 +18,8 @@ class ProductCard extends StatelessWidget {
   Widget build(BuildContext context) {
     double screenWidth = MediaQuery.of(context).size.width;
 
-    return SizedBox(
-      height: screenWidth * 0.30,
-      width: screenWidth * 0.45,
-      child: Card(
+    return  Card(
+        color: Colors.white,
         elevation: 4,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
         child: Padding(
@@ -69,7 +67,7 @@ class ProductCard extends StatelessWidget {
             ],
           ),
         ),
-      ),
+      
     );
   }
 }
